@@ -196,6 +196,24 @@ a:hover { color: var(--accent-alt); border-bottom-color: var(--accent-alt); }
   -webkit-hyphens: auto;
 }
 
+/* "Presentations" / "Funding" lines under a paper */
+.paper .extra {
+  font-size: .9rem;
+  color: var(--ink-soft);
+  margin: 0 0 .6rem;
+  line-height: 1.55;
+}
+
+.paper .extra .label {
+  font-family: var(--sans);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-right: .4rem;
+}
+
 /* Small "PDF / Slides / Data" buttons under each paper */
 .links {
   display: flex;
