@@ -202,6 +202,9 @@ a:hover { color: var(--accent-alt); border-bottom-color: var(--accent-alt); }
   color: var(--ink-soft);
   margin: 0 0 .6rem;
   line-height: 1.55;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 .paper .extra .label {
